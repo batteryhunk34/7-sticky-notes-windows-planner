@@ -1,0 +1,1 @@
+# 7-sticky-notes-windows-planner
